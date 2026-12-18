@@ -1,0 +1,8 @@
+{
+  "type": "preload-native",
+  "name": "Change sky",
+  "author": "Raff",
+  "version": "0.1.0",
+  "entry": "libchangesky.so",
+  "minecraft_versions": []
+}
